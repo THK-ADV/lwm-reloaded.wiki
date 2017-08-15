@@ -1,1 +1,1 @@
-Welcome to the lwm-reloaded wiki!
+* [Einstellungen](https://github.com/THK-ADV/lwm-reloaded/wiki/Einstellungen)
